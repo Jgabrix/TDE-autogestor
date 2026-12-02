@@ -75,11 +75,11 @@ Cada integrante trabalha em uma branch própria e fica responsável pelo grupo d
 
 | Responsável | Parte | Arquivos principais | Branch sugerida |
 | --- | --- | --- | --- |
-| Integrante 1 | Modelagem, chaves, restrições e documentação do modelo | `sql/01_esquema.sql`, `docs/DER.svg`, `docs/DER.md`, `docs/dicionario_dados.md` | `feat/modelagem` |
-| Integrante 2 | Carga de dados, views, rotinas, triggers e privilégios | `sql/02_carga_dados.sql` a `sql/06_seguranca.sql` | `feat/rotinas-seguranca` |
-| Integrante 3 | Consultas, demonstrações de integridade, índices e análise de desempenho | `sql/07_consultas.sql` a `sql/09_demo_restricoes.sql`, `docs/otimizacao.md` | `feat/consultas-indices` |
-| Integrante 4 | Conexão Python, menu e repositórios CRUD | `src/`, `requirements.txt`, `.env.example` | `feat/backend-python` |
-| Integrante 5 | Integração, revisão do README, evidências e organização da entrega | `README.md`, revisão dos scripts e instruções de execução | `docs/integracao-entrega` |
+| João Gabriel Da Silva Gonçalves | Modelagem, chaves, restrições e documentação do modelo | `sql/01_esquema.sql`, `docs/DER.svg`, `docs/DER.md`, `docs/dicionario_dados.md` | `feat/modelagem` |
+| Gabriel Philipe Moreira de Oliveira | Carga de dados, views, rotinas, triggers e privilégios | `sql/02_carga_dados.sql` a `sql/06_seguranca.sql` | `feat/rotinas-seguranca` |
+| Andre Phillip Costa Serra | Consultas, demonstrações de integridade, índices e análise de desempenho | `sql/07_consultas.sql` a `sql/09_demo_restricoes.sql`, `docs/otimizacao.md` | `feat/consultas-indices` |
+| Daniel Elias Castro Aguiar | Conexão Python, menu e repositórios CRUD | `src/`, `requirements.txt`, `.env.example` | `feat/backend-python` |
+| João Gabriel da Silva Gonçalves | Integração, revisão do README, evidências e organização da entrega | `README.md`, revisão dos scripts e instruções de execução | `docs/integracao-entrega` |
 
 Se a equipe tiver menos de cinco pessoas, combinem as partes 2 e 3 ou as partes 1 e 5. Evitem que duas pessoas alterem o mesmo arquivo ao mesmo tempo; mudanças que cruzem responsabilidades devem ser combinadas antes.
 
